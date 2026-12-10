@@ -1,0 +1,2 @@
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install(c("ggplot2", "ggrepel", "gridExtra", "igraph", "DESeq2", "SummarizedExperiment", "WGCNA"), ask = FALSE, update = FALSE, Ncpus = 1)
