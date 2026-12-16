@@ -1,0 +1,2 @@
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install(c("DESeq2", "ggplot2", "ggrepel", "pheatmap", "dplyr", "ggalluvial", "fmsb", "igraph", "ggraph", "tidygraph", "RColorBrewer"), ask = FALSE, update = FALSE, Ncpus = 1)
