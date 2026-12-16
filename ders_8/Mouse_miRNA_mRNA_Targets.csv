@@ -1,0 +1,25 @@
+miRNA_ID,Target_mRNA,Expected_Pattern,Biological_Pathway
+mmu-miR-290a-5p,Cdkn1a,miRNA_DOWN_mRNA_UP,Cell Cycle Arrest & Differentiation
+mmu-miR-291a-3p,Rbl2,miRNA_DOWN_mRNA_UP,Epigenetic Remodeling
+mmu-miR-294-3p,Lats2,miRNA_DOWN_mRNA_UP,Hippo Signaling Pathway
+mmu-miR-295-3p,Dkk1,miRNA_DOWN_mRNA_UP,Wnt Signaling Inhibition
+mmu-miR-302a-3p,Lefty1,miRNA_DOWN_mRNA_UP,Nodal/TGF-beta Signaling
+mmu-miR-302b-3p,Pax3,miRNA_DOWN_mRNA_UP,Somitogenesis & Myogenesis
+mmu-miR-290a-3p,Myod1,miRNA_DOWN_mRNA_UP,Somitogenesis & Myogenesis
+mmu-miR-292a-3p,Myog,miRNA_DOWN_mRNA_UP,Somitogenesis & Myogenesis
+mmu-miR-293-3p,Mef2c,miRNA_DOWN_mRNA_UP,Somitogenesis & Myogenesis
+mmu-miR-302c-3p,Tnnt2,miRNA_DOWN_mRNA_UP,Cardiac & Muscle Development
+mmu-let-7a-5p,Hmga2,miRNA_UP_mRNA_DOWN,Pluripotency & Stemness
+mmu-let-7a-5p,Lin28a,miRNA_UP_mRNA_DOWN,Pluripotency & Stemness
+mmu-let-7b-5p,Trim71,miRNA_UP_mRNA_DOWN,Pluripotency & Stemness
+mmu-let-7c-5p,Myc,miRNA_UP_mRNA_DOWN,Pluripotency & Stemness
+mmu-miR-124-3p,Ptbp1,miRNA_UP_mRNA_DOWN,Neural Differentiation
+mmu-miR-124-3p,Sox9,miRNA_UP_mRNA_DOWN,Neural Differentiation
+mmu-miR-9-5p,Hes1,miRNA_UP_mRNA_DOWN,Notch Signaling & Neurogenesis
+mmu-miR-9-5p,Rest,miRNA_UP_mRNA_DOWN,Neural Differentiation
+mmu-miR-1a-3p,Hdac4,miRNA_UP_mRNA_DOWN,Somitogenesis & Myogenesis
+mmu-miR-133a-3p,Srf,miRNA_UP_mRNA_DOWN,Somitogenesis & Myogenesis
+mmu-miR-206-3p,Pax7,miRNA_UP_mRNA_DOWN,Somitogenesis & Myogenesis
+mmu-miR-196a-5p,Hoxb8,miRNA_UP_mRNA_DOWN,Anterior-Posterior Patterning
+mmu-miR-196b-5p,Hoxa7,miRNA_UP_mRNA_DOWN,Anterior-Posterior Patterning
+mmu-miR-10a-5p,Hoxb1,miRNA_UP_mRNA_DOWN,Anterior-Posterior Patterning
